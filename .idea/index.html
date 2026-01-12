@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title> In hình tam giác</title>
+</head>
+<body>
+<script>
+    let result = "";
+    for (let i = 1; i <= 5; i++) {
+        for (let j = 0; j < i; j++) {
+            result += "*"
+        }
+        result += "<br>" + '<br>'
+
+    }
+    for (let i = 5; i >= 1; i--) {
+        for (let j = 1; j <= i; j++) {
+            result += "*"
+        }
+        result += "<br>" + '<br>'
+    }
+    for (let i = 1; i <= 5; i++) {
+        for (let j = 0; j < 5 - i; j++) {
+            result += "&nbsp;&nbsp;"
+
+        }
+        for (let k = 0; k < i; k++) {
+            result += "*"
+        }
+
+        result += "<br>" + '<br>';
+    }
+    for (let i = 5; i >= 1; i--) {
+        for (let j = 0; j < 5 - i; j++) {
+            result += "&nbsp;&nbsp;"
+        }
+        for (let k = 0; k < i; k++) {
+            result += "*"
+        }
+        result += "<br>" + '<br>';
+    }
+
+    document.write(result)
+
+</script>
+
+</body>
+</html>
